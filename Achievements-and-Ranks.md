@@ -8,14 +8,14 @@ Kids advance through 8 rank tiers as they accumulate total lifetime XP. Ranks ar
 
 | Rank | XP Required |
 |------|-------------|
-| 🛡️ Squire | 0 |
-| ⚔️ Knight | 500 |
-| 🗡️ Guardian | 1,500 |
-| 💪 Warrior | 3,500 |
-| 🏅 Champion | 7,500 |
-| 🌟 Legend | 15,000 |
-| 🦸 Hero | 30,000 |
-| ✨ Mythic | 60,000 |
+| 🌱 Apprentice | 0 |
+| 🔍 Scout | 100 |
+| 🗺️ Adventurer | 500 |
+| ⚔️ Knight | 1,500 |
+| 🏅 Champion | 3,000 |
+| 🦸 Hero | 6,000 |
+| 🌟 Legend | 10,000 |
+| ✨ Mythic | 20,000 |
 
 Rank-up events trigger an animated notification and may unlock avatar shop items.
 
@@ -27,26 +27,54 @@ Achievements are one-time milestones that award a badge and bonus XP. They come 
 
 | Tier | Description |
 |------|-------------|
-| 🥉 Bronze | First steps, small streaks, early completions |
-| 🥈 Silver | Consistent effort, medium streaks, shop purchases |
-| 🥇 Gold | Long streaks, high total XP, rare events |
+| 🥉 Bronze | First steps, early milestones |
+| 🥈 Silver | Consistent effort and progress |
+| 🥇 Gold | Long-haul dedication and rare feats |
 
-### Example achievements
+### Quest completions
 
 | Achievement | Tier | Criteria |
 |-------------|------|---------|
-| ⚔️ First Quest | 🥉 Bronze | Complete your first assignment |
-| 🔥 Week Warrior | 🥉 Bronze | 7-day streak |
-| 💪 Month Champion | 🥈 Silver | 30-day streak |
-| 💯 Centurion | 🥈 Silver | 100 total quests completed |
-| 🌟 Legendary Streak | 🥇 Gold | 90-day streak |
-| 💰 XP Millionaire | 🥇 Gold | 10,000 total XP earned |
-| 🐾 Pet Whisperer | 🥈 Silver | Raise a pet to tier 5 |
-| 🛒 Shopaholic | 🥉 Bronze | Purchase 5 avatar items |
+| ⚔️ First Steps | 🥉 Bronze | Complete your first quest |
+| 🗡️ Quest Veteran | 🥈 Silver | Complete 50 quests |
+| 👑 Quest Legend | 🥇 Gold | Complete 200 quests |
 
-### 🔓 Earning achievements
+### XP earned
 
-The achievement check runs after every quest verification. If any new achievements are unlocked, the kid receives an in-app notification and the badge is added to their **Achievements** page. Badges can be downloaded as SVG files.
+| Achievement | Tier | Criteria |
+|-------------|------|---------|
+| 🐷 Piggy Bank | 🥉 Bronze | Earn 100 total lifetime XP |
+| 💰 Money Bags | 🥈 Silver | Earn 500 total lifetime XP |
+| 💎 Point Millionaire | 🥇 Gold | Earn 1,000 total lifetime XP |
+
+### Streaks
+
+| Achievement | Tier | Criteria |
+|-------------|------|---------|
+| 🔥 On Fire | 🥉 Bronze | Maintain a 7-day streak |
+| 🌊 Streak Master | 🥈 Silver | Maintain a 30-day streak |
+| ⚡ Unstoppable | 🥇 Gold | Maintain a 100-day streak |
+| 🛡️ Week Warrior | 🥉 Bronze | Complete *all* assigned quests every day for 7 consecutive days |
+
+### Treasure Shop
+
+| Achievement | Tier | Criteria |
+|-------------|------|---------|
+| 🎁 Treat Yourself | 🥉 Bronze | Redeem 5 rewards |
+| 🛒 Big Spender | 🥈 Silver | Redeem 20 rewards |
+
+### Pets
+
+| Achievement | Tier | Criteria |
+|-------------|------|---------|
+| 🐾 Growing Bond | 🥉 Bronze | Raise a pet to Level 2 (Youngling) |
+| 💕 Loyal Companion | 🥈 Silver | Raise a pet to Level 4 (Loyal) |
+| 💪 Mighty Beast | 🥇 Gold | Raise a pet to Level 6 (Mighty) |
+| 🏆 Legendary Tamer | 🥇 Gold | Raise a pet to Level 8 (Legendary) |
+
+### 🔓 How achievements unlock
+
+The achievement check runs after every quest verification. Newly unlocked badges appear on the kid's **Achievements** page and trigger an in-app notification. Badges can be downloaded as SVG files.
 
 ---
 

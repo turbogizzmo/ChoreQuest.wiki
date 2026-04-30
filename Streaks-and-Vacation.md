@@ -12,17 +12,6 @@ Each kid gets **one automatic streak freeze per calendar month**. If the daily r
 
 Manual freeze items can also be earned through achievements or the avatar shop and applied by the kid before a day is missed.
 
-### ⭐ XP bonus
-
-Maintaining a streak provides an ongoing XP multiplier on top of the base quest XP. The longer the streak, the higher the bonus (up to a cap).
-
-| Streak | Bonus |
-|--------|-------|
-| 1–6 days | +0% |
-| 7–13 days | +10% |
-| 14–29 days | +20% |
-| 30+ days | +50% |
-
 ---
 
 ## 🏖️ Vacation Mode

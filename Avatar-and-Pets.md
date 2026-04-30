@@ -31,28 +31,34 @@ Locked items are visible in the shop with a 🔒 lock icon. Tap to see how to un
 
 ## 🐾 Pets
 
-Each kid can have one active pet companion. There are **6 pet types** to choose from.
+Each kid can have one active pet companion. There are **6 pet types** to choose from:
+
+🐱 Cat · 🐶 Dog · 🐲 Dragon · 🦉 Owl · 🐰 Bunny · 🔥 Phoenix
+
+Dragon and Phoenix are legendary tier — harder to unlock but worth it.
 
 ### 📈 Pet levels
 
-Pets level up through 8 tiers based on accumulated pet XP. The pet's visual appearance changes at each tier:
+Pets level up through 8 tiers based on accumulated pet XP:
 
-| Tier | Name |
-|------|------|
-| 🥚 1 | Hatchling |
-| 🐣 2 | Youngling |
-| 🐱 3 | Cub |
-| 🐾 4 | Companion |
-| 🌟 5 | Familiar |
-| 🛡️ 6 | Guardian |
-| 🌙 7 | Elder |
-| ✨ 8 | Mythic |
+| Tier | Name | Pet XP needed |
+|------|------|--------------|
+| 1 | 🥚 Hatchling | 0 |
+| 2 | 🐣 Youngling | 50 |
+| 3 | 🐾 Companion | 150 |
+| 4 | 💛 Loyal | 350 |
+| 5 | 💪 Brave | 700 |
+| 6 | ⚡ Mighty | 1,200 |
+| 7 | 🌟 Majestic | 2,000 |
+| 8 | 👑 Legendary | 3,500 |
+
+The pet's visual appearance changes at each tier.
 
 ### ⭐ Earning pet XP
 
 Pet XP is earned by:
 
-- ⚔️ **Completing quests** — each verified assignment awards a small amount of pet XP.
+- ⚔️ **Completing quests** — each verified assignment awards pet XP equal to the quest's XP value.
 - 🍖 **Feed** — once per day for bonus pet XP.
 - 💖 **Pet** — once per day for bonus pet XP.
 - 🎮 **Play** — once per day for bonus pet XP.
