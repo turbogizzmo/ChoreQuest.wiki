@@ -1,5 +1,7 @@
 # 🎭 Avatar & Pets
 
+![Avatar Editor](screenshots/avatar-editor.png)
+
 ---
 
 ## 🎨 Avatar Editor
@@ -16,6 +18,8 @@ Every kid has a fully customizable SVG avatar. The editor (**nav → Avatar**) l
 | 🎩 Hat | Caps, crowns, helmets, and more |
 | 🛡️ Gear | Shields, weapons, accessories |
 | 👕 Outfit | Shirts, armor, robes |
+
+![Avatar Shop](screenshots/avatar-shop.png)
 
 ### 🔓 Unlocking items
 

@@ -4,6 +4,8 @@
 
 ## 📅 Calendar
 
+![Calendar](screenshots/calendar.png)
+
 The Calendar (**nav → Calendar**) shows a weekly view of all assignments across all kids. Each day lists the assignments with their current status and the assigned kid's avatar.
 
 ### ✅ Verifying a pending assignment

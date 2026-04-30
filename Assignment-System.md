@@ -1,5 +1,7 @@
 # 📅 Assignment System
 
+![Calendar](screenshots/calendar.png)
+
 Assignments are the scheduled instances of a quest (chore) for a specific kid on a specific day. This page explains how they are created, managed, and resolved.
 
 ---

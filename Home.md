@@ -21,6 +21,18 @@ Welcome to the ChoreQuest documentation hub. Pick a topic below to dive in.
 
 ---
 
+## 📸 Screenshots
+
+| Kid Dashboard | Calendar | Avatar Shop |
+|---|---|---|
+| ![Kid Dashboard](screenshots/kid-dashboard.png) | ![Calendar](screenshots/calendar.png) | ![Avatar Shop](screenshots/avatar-shop.png) |
+
+| Leaderboard | Parent Dashboard | Achievements |
+|---|---|---|
+| ![Leaderboard](screenshots/leaderboard.png) | ![Parent Dashboard](screenshots/parent-dashboard.png) | ![Profile & Achievements](screenshots/kid-profile.png) |
+
+---
+
 ## 🗺️ Quick orientation
 
 ChoreQuest has two roles:

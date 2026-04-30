@@ -1,5 +1,7 @@
 # 🏆 Achievements & Ranks
 
+![Profile & Achievements](screenshots/kid-profile.png)
+
 ---
 
 ## ⚔️ Ranks
