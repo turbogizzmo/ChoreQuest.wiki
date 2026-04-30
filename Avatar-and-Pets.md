@@ -1,66 +1,70 @@
-# Avatar & Pets
+# 🎭 Avatar & Pets
 
-## Avatar Editor
+---
+
+## 🎨 Avatar Editor
 
 Every kid has a fully customizable SVG avatar. The editor (**nav → Avatar**) lets them mix and match:
 
 | Category | Options |
 |----------|---------|
-| Body shape | Several base body types |
-| Head | Multiple face shapes and skin tones |
-| Hair | Many styles and colors |
-| Eyes | Eye shapes and colors |
-| Mouth | Smile, smirk, etc. |
-| Hat | Caps, crowns, helmets, and more |
-| Gear | Shields, weapons, accessories |
-| Outfit | Shirts, armor, robes |
+| 🧍 Body shape | Several base body types |
+| 😊 Head | Multiple face shapes and skin tones |
+| 💇 Hair | Many styles and colors |
+| 👁️ Eyes | Eye shapes and colors |
+| 👄 Mouth | Smile, smirk, and more |
+| 🎩 Hat | Caps, crowns, helmets, and more |
+| 🛡️ Gear | Shields, weapons, accessories |
+| 👕 Outfit | Shirts, armor, robes |
 
-### Unlocking items
+### 🔓 Unlocking items
 
 Items are unlocked in three ways:
 
-1. **XP purchase** — spend XP in the Avatar Shop.
-2. **Milestone unlock** — automatically awarded at certain XP or rank thresholds.
-3. **Quest drop** — a random chance on any quest verification; rarity scales with drop tier.
+1. 💰 **XP purchase** — spend XP in the Avatar Shop.
+2. 🏆 **Milestone unlock** — automatically awarded at certain XP or rank thresholds.
+3. 🎲 **Quest drop** — a random chance on any quest verification; rarity scales with drop tier.
 
-Locked items are visible in the shop with a lock icon. Hover/tap to see how to unlock them.
+Locked items are visible in the shop with a 🔒 lock icon. Tap to see how to unlock them.
 
 ---
 
-## Pets
+## 🐾 Pets
 
-Each kid can have one active pet companion. There are 6 pet types to choose from.
+Each kid can have one active pet companion. There are **6 pet types** to choose from.
 
-### Pet levels
+### 📈 Pet levels
 
-Pets level up through 8 tiers based on accumulated pet XP:
+Pets level up through 8 tiers based on accumulated pet XP. The pet's visual appearance changes at each tier:
 
 | Tier | Name |
 |------|------|
-| 1 | Hatchling |
-| 2 | Youngling |
-| 3 | Cub |
-| 4 | Companion |
-| 5 | Familiar |
-| 6 | Guardian |
-| 7 | Elder |
-| 8 | Mythic |
+| 🥚 1 | Hatchling |
+| 🐣 2 | Youngling |
+| 🐱 3 | Cub |
+| 🐾 4 | Companion |
+| 🌟 5 | Familiar |
+| 🛡️ 6 | Guardian |
+| 🌙 7 | Elder |
+| ✨ 8 | Mythic |
 
-The pet's visual appearance changes at each tier.
-
-### Earning pet XP
+### ⭐ Earning pet XP
 
 Pet XP is earned by:
 
-- **Completing quests** — each verified assignment awards a small amount of pet XP.
-- **Daily interactions** — kids can Feed, Pet, and Play with their companion once per day for bonus pet XP. The three actions each have a cooldown that resets at midnight.
+- ⚔️ **Completing quests** — each verified assignment awards a small amount of pet XP.
+- 🍖 **Feed** — once per day for bonus pet XP.
+- 💖 **Pet** — once per day for bonus pet XP.
+- 🎮 **Play** — once per day for bonus pet XP.
 
-### Pet level notifications
+All three daily interactions reset at midnight.
 
-When a pet advances a tier, the kid gets a celebration notification with the new appearance.
+### 🎉 Level-up notifications
+
+When a pet advances a tier, the kid gets a celebration notification with the new appearance revealed.
 
 ---
 
-## Daily Spin Wheel
+## 🎰 Daily Spin Wheel
 
-Once all of a kid's daily quests are verified, a **Spin** button unlocks on their dashboard. The spin wheel awards bonus XP with varying probabilities across several reward tiers. The wheel can only be spun once per day.
+Once **all** of a kid's daily quests are verified, a **Spin** button unlocks on their dashboard. The spin wheel awards bonus XP across several reward tiers with varying probabilities. The wheel can only be spun **once per day** — choose wisely! 🍀
