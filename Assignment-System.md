@@ -59,6 +59,19 @@ Parents can remove (delete) an assignment from the Calendar, or **verify a pendi
 
 ---
 
+## 🔁 Multiple completions per day
+
+Some chores make sense to do more than once a day — refilling a pet's water bowl, taking out trash, etc. Setting **Max completions per day** (default: 1) on a chore changes how the assignment behaves:
+
+- The assignment stays `pending` after each completion until it has been submitted the full number of times.
+- The kid's button shows progress: **Complete (1/3)**, **Complete (2/3)**, etc.
+- XP is scaled to the number of completions: a 10 XP chore set to 3 completions awards 30 XP when fully verified.
+- A parent must verify the assignment (which covers all completions at once) before XP is awarded.
+
+This setting is also available on Bounty Board chores — see [Parent Tools → Bounty Board](Parent-Tools#-bounty-board).
+
+---
+
 ## 🔄 Quest trading
 
 Kids can propose swapping a pending assignment with a sibling from the Calendar. The sibling receives a real-time notification and can accept or decline. Accepted trades reassign the `user_id` on both assignments. See [Rotation System](Rotation-System) for more on trading mechanics.

@@ -35,56 +35,129 @@ Generate keys in **Admin → API Keys**. Keys authenticate as the creating admin
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/chores/` | List all chores |
-| `POST` | `/api/chores/` | Create a chore |
-| `GET` | `/api/chores/{id}` | Get a single chore |
-| `PUT` | `/api/chores/{id}` | Update a chore |
-| `DELETE` | `/api/chores/{id}` | Delete a chore |
+| `GET` | `/api/chores` | List all chores |
+| `POST` | `/api/chores` | Create a chore |
+| `GET` | `/api/chores/{chore_id}` | Get a single chore |
+| `PUT` | `/api/chores/{chore_id}` | Update a chore |
+| `DELETE` | `/api/chores/{chore_id}` | Delete a chore |
+| `GET` | `/api/chores/templates` | List quest templates |
+| `GET` | `/api/chores/categories` | List categories |
+| `POST` | `/api/chores/categories` | Create a category |
 
 ### 📅 Assignments
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/chores/assignments` | List assignments (filter by date, user, status) |
-| `POST` | `/api/chores/assignments/{id}/complete` | Kid submits completion |
-| `POST` | `/api/chores/assignments/{id}/verify` | Parent verifies a completed assignment |
-| `POST` | `/api/chores/assignments/{id}/parent-verify` | Parent verifies pending directly (pending → verified) |
-| `POST` | `/api/chores/assignments/{id}/uncomplete` | Revert completed → pending |
-| `DELETE` | `/api/chores/assignments/{id}` | Remove an assignment |
-| `POST` | `/api/chores/generate` | Trigger assignment generation for a date range |
+| `GET` | `/api/chores/{chore_id}/rules` | List assignment rules for a chore |
+| `POST` | `/api/chores/{chore_id}/assign` | Assign a chore to a kid with a schedule |
+| `PUT` | `/api/chores/rules/{rule_id}` | Update an assignment rule |
+| `DELETE` | `/api/chores/rules/{rule_id}` | Remove an assignment rule |
+| `POST` | `/api/chores/{chore_id}/complete` | Kid submits completion (optional `?kid_id=` for admin/parent on behalf of kid) |
+| `POST` | `/api/chores/{chore_id}/verify` | Parent verifies a completed assignment (optional `?kid_id=`) |
+| `POST` | `/api/chores/{chore_id}/uncomplete` | Revert completed → pending (optional `?kid_id=`) |
+| `POST` | `/api/chores/{chore_id}/skip` | Skip a pending assignment (optional `?kid_id=`) |
+| `POST` | `/api/chores/assignments/{assignment_id}/parent-verify` | Parent verifies a pending assignment directly (no kid submission required) |
+| `POST` | `/api/chores/assignments/{assignment_id}/feedback` | Parent adds feedback note to an assignment |
+| `DELETE` | `/api/calendar/assignments/{assignment_id}` | Remove an assignment |
 
-### 👥 Users
-
-| Method | Path | Description |
-|--------|------|-------------|
-| `GET` | `/api/users/` | List all users (admin) |
-| `GET` | `/api/users/{id}` | Get a user profile |
-| `PUT` | `/api/users/{id}` | Update a user |
-| `DELETE` | `/api/users/{id}` | Delete a user (admin) |
-| `GET` | `/api/users/{id}/stats` | XP, streak, rank, quest counts |
-
-### ⭐ XP & Points
+### 📅 Calendar
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/points/` | List point transactions |
-| `GET` | `/api/points/leaderboard` | Weekly XP rankings |
+| `GET` | `/api/calendar` | Weekly calendar view (all kids, all assignments) |
+| `POST` | `/api/calendar/trade` | Propose a quest trade with a sibling |
+| `POST` | `/api/calendar/trade/{notification_id}/accept` | Accept a trade proposal |
+| `POST` | `/api/calendar/trade/{notification_id}/deny` | Deny a trade proposal |
+
+### 🏹 Bounty Board
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/bounty` | List active bounties |
+| `GET` | `/api/bounty/claims` | List bounty claims (parents see all; kids see own) |
+| `POST` | `/api/bounty/{chore_id}/claim` | Kid claims a bounty |
+| `POST` | `/api/bounty/{chore_id}/complete` | Kid submits bounty completion (photo optional) |
+| `DELETE` | `/api/bounty/{chore_id}/claim` | Kid abandons a claim |
+| `POST` | `/api/bounty/claims/{claim_id}/verify` | Parent approves a bounty claim, awards XP |
+| `POST` | `/api/bounty/claims/{claim_id}/reject` | Parent rejects a bounty claim |
+| `POST` | `/api/bounty/reset-claims` | Reset daily bounty claims (runs automatically at midnight) |
+
+### 📊 Stats
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/stats/me` | Current user's XP, streak, rank, pet, achievements |
+| `GET` | `/api/stats/kids` | All kids' stats (parent) |
+| `GET` | `/api/stats/party` | Party page stats (all kids) |
+| `GET` | `/api/stats/family` | Family summary (parent) |
+| `GET` | `/api/stats/family/{kid_id}` | Single kid detail (parent) |
+| `GET` | `/api/stats/leaderboard` | Weekly XP leaderboard |
+| `GET` | `/api/stats/achievements/all` | All achievement definitions |
+| `GET` | `/api/stats/{user_id}` | Another user's public stats |
+| `GET` | `/api/stats/history/{user_id}` | XP history for charts |
+| `GET` | `/api/stats/achievements/{achievement_id}/badge` | Download SVG achievement badge |
+
+### 🎰 Spin Wheel
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/spin/availability` | Check if kid can spin (available spins, reason, last result) |
+| `POST` | `/api/spin/spin` | Execute a spin — awards random XP from wheel segments |
 
 ### 🏪 Rewards & Shop
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/rewards/` | List treasure shop rewards |
-| `POST` | `/api/rewards/` | Create a reward (parent) |
-| `POST` | `/api/rewards/{id}/redeem` | Kid redeems a reward |
-| `GET` | `/api/rewards/redemptions` | List pending redemptions (parent) |
-| `POST` | `/api/rewards/redemptions/{id}/fulfill` | Mark redemption fulfilled |
+| `GET` | `/api/rewards` | List treasure shop rewards |
+| `POST` | `/api/rewards` | Create a reward (parent) |
+| `PUT` | `/api/rewards/{reward_id}` | Update a reward (parent) |
+| `DELETE` | `/api/rewards/{reward_id}` | Soft-delete a reward (parent) |
+| `POST` | `/api/rewards/{reward_id}/redeem` | Kid redeems a reward (XP deducted immediately) |
+| `GET` | `/api/rewards/redemptions` | List redemptions (parents see all; kids see own) |
+| `POST` | `/api/rewards/redemptions/{id}/fulfill` | Parent marks redemption fulfilled |
+| `POST` | `/api/rewards/redemptions/{id}/approve` | Approve a pending redemption |
+| `POST` | `/api/rewards/redemptions/{id}/deny` | Deny and refund a redemption |
+
+### 📋 Wishlist
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/wishlist` | Kid's wishlist items |
+| `POST` | `/api/wishlist` | Add a wishlist item |
+| `PUT` | `/api/wishlist/{item_id}` | Update a wishlist item |
+| `DELETE` | `/api/wishlist/{item_id}` | Remove a wishlist item |
+| `POST` | `/api/wishlist/{item_id}/convert` | Parent converts wishlist item into a reward |
+
+### 🏖️ Vacation
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/vacation` | List vacation periods |
+| `POST` | `/api/vacation` | Create a vacation (auto-skips assignments in range) |
+| `PATCH` | `/api/vacation/{vacation_id}` | Trim vacation end date (early return) |
+| `DELETE` | `/api/vacation/{vacation_id}` | Cancel vacation (restores skipped assignments) |
+
+### 🎉 Seasonal Events
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/events` | List events |
+| `POST` | `/api/events` | Create an XP multiplier event (parent) |
+| `PUT` | `/api/events/{event_id}` | Update an event |
+| `POST` | `/api/events/{event_id}/end` | End an active event early |
+| `DELETE` | `/api/events/{event_id}` | Delete an event |
+
+### ⭐ Points
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/api/points` | List point transactions for current user |
 
 ### 🔔 Notifications
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/notifications/` | List notifications for current user |
+| `GET` | `/api/notifications` | List notifications for current user |
 | `POST` | `/api/notifications/{id}/read` | Mark notification read |
 | `POST` | `/api/notifications/read-all` | Mark all read |
 
@@ -92,8 +165,8 @@ Generate keys in **Admin → API Keys**. Keys authenticate as the creating admin
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `GET` | `/api/settings/` | Get family settings |
-| `PUT` | `/api/settings/` | Update family settings (parent) |
+| `GET` | `/api/settings` | Get family settings |
+| `PUT` | `/api/settings` | Update family settings (parent) |
 
 ### 🛡️ Admin
 
@@ -130,15 +203,15 @@ Returns the family leaderboard and recent activity. Generate the share token in 
 ### Complete a quest via API key
 
 ```bash
-curl -X POST https://your-host/api/chores/assignments/42/complete \
-  -H "X-API-Key: your-key" \
-  -H "Content-Type: application/json" \
-  -d '{"notes": "Done before dinner"}'
+# Complete chore ID 5 for kid ID 3 (admin/parent acting on behalf of a kid)
+curl -X POST "https://your-host/api/chores/5/complete?kid_id=3" \
+  -H "X-API-Key: your-key"
 ```
 
-### Parent-verify a pending assignment
+### Parent-verify a pending assignment directly
 
 ```bash
+# Verify assignment ID 42 without the kid having submitted it first
 curl -X POST https://your-host/api/chores/assignments/42/parent-verify \
   -H "X-API-Key: your-key"
 ```
@@ -148,6 +221,13 @@ Returns the updated assignment with `"status": "verified"`.
 ### Get leaderboard
 
 ```bash
-curl https://your-host/api/points/leaderboard \
+curl https://your-host/api/stats/leaderboard \
   -H "X-API-Key: your-key"
+```
+
+### Check spin availability
+
+```bash
+curl https://your-host/api/spin/availability \
+  -H "Authorization: Bearer <token>"
 ```

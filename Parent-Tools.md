@@ -29,13 +29,37 @@ If a completed assignment needs to be reversed (e.g., wrong photo), use **Uncomp
 
 ## 📋 Bounty Board
 
-The Bounty Board is for one-off tasks that aren't part of the regular quest schedule. Parents post a bounty with a title, description, and XP reward. Any kid can claim and complete it — first come, first served — or parents can assign it to a specific kid.
+The Bounty Board is for one-off tasks outside the regular quest schedule. Parents post a bounty with a title, description, and XP reward. Any kid can claim it — first come, first served — or parents can assign it to a specific kid.
+
+### 📋 Posting a bounty
+
+When creating a bounty, parents can set:
+
+- **Requires photo proof** — kid must attach an image when submitting completion.
+- **Max completions per day** — how many times the bounty can be completed in a single day (default: 1). Set this to 2 or 3 for tasks that naturally repeat, like refilling a pet's water bowl. Each completion requires its own parent verification before the kid can claim again.
+
+### 🔄 Claim → Complete → Verify flow
+
+1. Kid taps **Accept Bounty** on the board.
+2. Kid completes the task and taps **Submit** (attaches photo if required, optionally adds a note).
+3. Parent sees the pending claim in **Pending Verifications** on the home dashboard alongside regular chore submissions — with date label, submission time, kid note, and photo proof.
+4. Parent taps **Approve** or **Reject** inline.
+   - **Approve** → XP is awarded, claim is verified. If `max_completions_per_day > 1` and the kid hasn't hit the daily cap, the bounty resets to claimable so they can do it again.
+   - **Reject** → claim is returned to unclaimed, kid can try again.
+
+### 🚶 Abandoning a claim
+
+A kid can abandon a claim they accepted but haven't completed yet. The bounty returns to the board and another kid (or the same kid) can claim it again.
 
 ---
 
 ## 🏪 Treasure Shop
 
-Parents create rewards (screen time, outings, prizes) with an XP cost. Kids browse the shop and spend their earned XP to redeem. Parents see pending redemptions in the admin view and mark them fulfilled.
+Parents create rewards (screen time, outings, prizes) with an XP cost. Kids browse the shop and spend their earned XP to redeem.
+
+Redemptions are **auto-approved** — XP is deducted immediately when a kid redeems. Parents don't need to approve the spend; instead, they fulfill the reward in the real world and then mark it as **Fulfilled** from the Inventory view. This separates "approved the XP spend" from "actually handed it out."
+
+Parents and kids both receive a notification when a redemption is fulfilled.
 
 ---
 
